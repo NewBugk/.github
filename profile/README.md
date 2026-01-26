@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://你的域名/logo.png" alt="NewBug" width="150" />
+  <img src="https://newbug.com.cn/assets/logo_black-BDwiBXWe.png" alt="NewBug" width="150" />
   
   # NewBug
   
@@ -25,16 +25,15 @@
 
 | 资源 | 链接 |
 |------|------|
-| 🌐 官网 | [newbug.top](https://你的网站) |
+| 🌐 官网 | [NewBug](https://newbug.com.cn) |
 | 📖 文档 | [docs.newbug.top](https://你的文档) |
-| 💬 Discord | [加入社区](https://discord.gg/xxx) |
 
 ## 🛠️ 技术栈
 
-`ox_core` `ox_lib` `ox_inventory` `ox_target` `Lua` `TypeScript` `React`
+`Lua` `TypeScript` `React`
 
 ---
 
-<div align="center">
-  <sub>Made with ❤️ by NewBug Team</sub>
-</div>
+<span>用</span>
+              <Heart className="w-4 h-4 text-red-500" />
+              <span>制作，为开源社区贡献力量</span>
