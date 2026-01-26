@@ -1,3 +1,4 @@
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://newbug.com.cn/assets/logo-qhneJlrc.png">
   <source media="(prefers-color-scheme: light)" srcset="https://newbug.com.cn/assets/logo_black-BDwiBXWe.png">
