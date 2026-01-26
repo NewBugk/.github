@@ -12,7 +12,7 @@
   
   ---
   
-  [![网站](https://img.shields.io/badge/Website-newbug.top-blue?style=for-the-badge)](https://newbug.com.cn)
+  [![网站](https://img.shields.io/badge/Website-NewBug-blue?style=for-the-badge)](https://newbug.com.cn)
   
 </div>
 
