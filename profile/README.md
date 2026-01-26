@@ -34,6 +34,6 @@
 
 ---
 
-<span>用</span>
-              <Heart className="w-4 h-4 text-red-500" />
-              <span>制作，为开源社区贡献力量</span>
+<div align="center">
+  <sub>用 :heart: 制作，为开源社区贡献力量</sub>
+</div>
