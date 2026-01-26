@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://newbug.com.cn/assets/logo_black-BDwiBXWe.png" alt="NewBug" width="250" />
+  <img src="https://newbug.com.cn/assets/logo_black-BDwiBXWe.png" alt="NewBug" width="350" />
   
   
   **为 FiveM / RedM 开源社区贡献力量**
